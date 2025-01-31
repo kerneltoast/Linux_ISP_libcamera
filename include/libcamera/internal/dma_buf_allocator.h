@@ -15,6 +15,7 @@
 #include <libcamera/base/flags.h>
 #include <libcamera/base/shared_fd.h>
 #include <libcamera/base/unique_fd.h>
+#include <cstdint>
 
 namespace libcamera {
 
